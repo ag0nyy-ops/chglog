@@ -36,7 +36,7 @@ This is a from-scratch rewrite, not a fork: no code was copied. It keeps the ori
 Needs Go 1.22+ and git.
 
 ```sh
-go install github.com/ag0nyy-ops/revived/chglog@latest
+go install github.com/ag0nyy-ops/chglog@latest
 ```
 
 Or build from a clone:

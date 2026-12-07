@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ag0nyy-ops/revived/chglog/internal/changelog"
-	"github.com/ag0nyy-ops/revived/chglog/internal/gitlog"
-	"github.com/ag0nyy-ops/revived/chglog/internal/semver"
+	"github.com/ag0nyy-ops/chglog/internal/changelog"
+	"github.com/ag0nyy-ops/chglog/internal/gitlog"
+	"github.com/ag0nyy-ops/chglog/internal/semver"
 )
 
 const usage = `chglog - generate a CHANGELOG from Conventional Commits and git tags

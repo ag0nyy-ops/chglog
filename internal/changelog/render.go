@@ -7,8 +7,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/ag0nyy-ops/revived/chglog/internal/commit"
-	"github.com/ag0nyy-ops/revived/chglog/internal/gitlog"
+	"github.com/ag0nyy-ops/chglog/internal/commit"
+	"github.com/ag0nyy-ops/chglog/internal/gitlog"
 )
 
 // Section maps a commit type to a heading.

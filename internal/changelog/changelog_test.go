@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ag0nyy-ops/revived/chglog/internal/commit"
-	"github.com/ag0nyy-ops/revived/chglog/internal/gitlog"
-	"github.com/ag0nyy-ops/revived/chglog/internal/semver"
+	"github.com/ag0nyy-ops/chglog/internal/commit"
+	"github.com/ag0nyy-ops/chglog/internal/gitlog"
+	"github.com/ag0nyy-ops/chglog/internal/semver"
 )
 
 func mk(hash, msg string, parents ...string) commit.Commit {

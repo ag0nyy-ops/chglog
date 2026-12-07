@@ -9,7 +9,7 @@ import (
 	"os/exec"
 	"strings"
 
-	"github.com/ag0nyy-ops/revived/chglog/internal/commit"
+	"github.com/ag0nyy-ops/chglog/internal/commit"
 )
 
 // Repo is a git working tree or bare repository on disk.

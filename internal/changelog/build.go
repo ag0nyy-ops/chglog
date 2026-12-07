@@ -5,9 +5,9 @@ import (
 	"regexp"
 	"sort"
 
-	"github.com/ag0nyy-ops/revived/chglog/internal/commit"
-	"github.com/ag0nyy-ops/revived/chglog/internal/gitlog"
-	"github.com/ag0nyy-ops/revived/chglog/internal/semver"
+	"github.com/ag0nyy-ops/chglog/internal/commit"
+	"github.com/ag0nyy-ops/chglog/internal/gitlog"
+	"github.com/ag0nyy-ops/chglog/internal/semver"
 )
 
 // Release is one section of the changelog. The unreleased section has an
